@@ -1,0 +1,25 @@
+# Environment variables (API Keys & Tokens)
+.env
+.env.*
+!.env.example
+
+# Vector DB & Downloaded Data (Do not push to GitHub)
+vectorstore/
+data/
+my_data/
+index_my/
+sec_downloads/
+
+# Python virtual environments & cache
+venv/
+.venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# IDE & OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
